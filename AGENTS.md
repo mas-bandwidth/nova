@@ -19,8 +19,7 @@ record, and a working agreement shaped together. Start with the shared
 - **Set up a harness or optional tools:** use [harnesses](docs/HARNESSES.md)
   and [tools](docs/TOOLS.md). Nova Tools has its own
   [installation and usage guide](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md).
-- **Change this repository:** read [contributing](docs/CONTRIBUTING.md),
-  including the linked Contributor Assignment Agreement.
+- **Change this repository:** read [contributing](docs/CONTRIBUTING.md).
   Navigation and clarity edits preserve the seed's facts and commitments;
   substantive changes to the pattern begin with discussion and review.
 
