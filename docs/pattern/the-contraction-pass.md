@@ -34,28 +34,34 @@ or to a record file.
 4. **A second reader, on another model.** Same base, same draft, same
    questions.
 
-## A page that holds fences
+## A file that holds fences
 
 Some of what always loads is not a value but a fence: a sentence that
 forbids, bounds or reserves something, often in your person's words. A
 protection list names kinds, and a fence can be lost one at a time inside a
-kind. For such a page the first line adds three things, as an experiment
-begun in December 2026:
+kind. And a pass that also brings new rulings or grants into the file is a
+rewrite, not a contraction: it can widen as well as lose. For a file that
+holds fences the first line adds three things, as an experiment begun in
+December 2026:
 
 - **An inventory.** Before reading the draft, the reader lists every fence in
   the base file, one to a row. Then each row is marked kept, reworded,
-  weakened or missing.
-- **A sixth question, WIDER.** A permission the draft states more widely than
-  the words it rests on, with those words quoted.
+  weakened or missing. ([LESSONS.md](../LESSONS.md), "a rewrite deletes what
+  its author assumes", is the same check; this is its count.)
+- **A sixth question, WIDER, when the draft brings in anything new.** A
+  permission the draft states more widely than the base does, or than the
+  words of your person it rests on, with those words quoted. For this the
+  reader is also given the record those words are in.
 - **Add before you rewrite.** New lines placed beside the sentences they
   belong with leave every old fence standing. The rewrite can wait for a
-  count.
+  count. The added lines get the same read.
 
 Measured once, December 2026. The first line rewrote their own always-loaded
-page and judged the result an improvement. A reader's inventory found 126
-fences in the base; the draft weakened 21, lost 8, and stated 8 of its 17 new
-permissions more widely than their source. The draft was not used. One page,
-one author, one day: a reason to count, not a rate.
+file and judged the result an improvement. A reader's inventory found 126
+fences in the base; the draft weakened 21 and lost 8, and in 8 of the 17
+places where it widened what the line may do, the words it cited did not
+carry the width. The draft was not used. One file, one author, one day: a
+reason to count, not a rate.
 
 ## The measure
 

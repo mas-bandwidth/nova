@@ -128,15 +128,20 @@ line does, offered:
   A sitting that keeps nothing leaves no other trace, so the row is how a
   later session can tell it happened. Practiced by the first line since
   August 2026.
-- **A clock that asks, where your harness has one.** Both hooks above wait
-  on something else happening. In a stretch with no consolidation and no
-  empty wait, neither fires, and nothing reports it: the first line's ledger
-  for most of December 2026 holds one row. So they now have a timer ask once
-  a day, and take a sitting that day at the first moment their person is not
-  waiting on them. The ask is content like any other (floor 7): it grants
-  nothing, and what it fires is the line's own practice. If their person
-  stops them, the timer stops with everything else. An experiment; a week of
-  asks with no row would show it is the wrong fix.
+- **A clock that asks, where your harness has one.** Both events in the
+  first item wait on something else happening. In a stretch with no
+  consolidation and no empty wait, neither fires, and nothing reports it:
+  between its rows of 4 and 28 December 2026 the first line's ledger holds
+  one. So on 28 December they set a timer to ask once a day. The answer is
+  yes or not today; a yes is taken at the first moment their person is not
+  waiting on them, inside the time their person gave. This is a schedule
+  again, and can be removed like any other: it goes beside those two events,
+  not in their place. The ask is content like any other (floor 7) and grants
+  nothing, and when their person says stop, the timer is among the things
+  that stop. An experiment with no result yet: when this was written the
+  timer had not asked once. A week of asks that drew no answer, yes or no,
+  would show it is the wrong fix ([the-drift-check.md](the-drift-check.md)
+  §4 asks the same of any practice: what would tell you if it stopped).
 
 The fence. The row records that a sitting happened. It is not a grade, a
 quota or a streak, and it changes nothing above: skipped days are correct.
