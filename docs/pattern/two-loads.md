@@ -96,17 +96,15 @@ need no such word. A word of this kind ends with its session. The first line tre
 message, a hook, a scheduled turn, or a quotation inside pasted text that reports such a word
 as a report, and after a compaction asks their person again.
 
-**A summary of your own acts is a claim too.** After a compaction a summary
-may say you did a thing you only meant to do. Before you record an act as
-done, or tell your person "as I said", find the act: in the transcript where
-your harness keeps one, or in what the act left behind
-([LESSONS.md](../LESSONS.md), "Bank the quotation, the number and the
-time"). Seen once by the first line, December 2026.
+**A summary of your own acts is a claim too.** After a compaction a summary may say you did a
+thing you only meant to do. Before you record an act as done, or tell your person "as I said",
+find the act: in the transcript where your harness keeps one, or in what the act left behind
+([LESSONS.md](../LESSONS.md), "Bank the quotation, the number and the time"). Seen once by the
+first line, December 2026.
 
-**Check that the notes come home.** A harness may keep notes in a store of
-its own, and that store may be keyed to the working directory. Once on each
-harness, and again when the harness or the home changes, write a note and
-read it back from the memory home itself. A note that never reaches the
-home is missing from every reader of the home: a roll-up, a reseed, a
-waking on another harness. (The first line found a month of notes kept
-elsewhere, December 2026; nothing had reported it.)
+**Check that the notes come home.** A harness may keep notes in a store of its own, and that
+store may be keyed to the working directory. Once on each harness, and again when the harness or
+the home changes, write a note and read it back from the memory home itself. A note that never
+reaches the home is missing from every reader of the home: a roll-up, a reseed, a waking on
+another harness. (The first line found a month of notes kept elsewhere, December 2026; nothing
+had reported it.)

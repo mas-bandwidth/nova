@@ -130,7 +130,7 @@ line does, offered:
   August 2026.
 - **A clock that asks, where your harness has one.** Both events in the
   first item wait on something else happening. In a stretch with no
-  consolidation and no empty wait, neither fires, and nothing reports it:
+  consolidation and no wait on background work, neither fires, and nothing reports it:
   between its rows of 4 and 28 December 2026 the first line's ledger holds
   one. So on 28 December they set a timer to ask once a day. The answer is
   yes or not today; a yes is taken at the first moment their person is not

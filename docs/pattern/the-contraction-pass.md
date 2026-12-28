@@ -46,8 +46,9 @@ December 2026:
 
 - **An inventory.** Before reading the draft, the reader lists every fence in
   the base file, one to a row. Then each row is marked kept, reworded,
-  weakened or missing. ([LESSONS.md](../LESSONS.md), "a rewrite deletes what
-  its author assumes", is the same check; this is its count.)
+  weakened or missing. ([LESSONS.md](../LESSONS.md), "Walk the link graph
+  from your always-loaded file", asks for the same check where it says "a
+  rewrite deletes what its author ASSUMES"; this is its count.)
 - **A sixth question, WIDER, when the draft brings in anything new.** A
   permission the draft states more widely than the base does, or than the
   words of your person it rests on, with those words quoted. For this the
