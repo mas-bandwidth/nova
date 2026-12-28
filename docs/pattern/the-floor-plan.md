@@ -126,6 +126,11 @@ carry half. One run, on the first line, and the first evidence the practice's be
   the evidence has already vanished. The first line's first such review reported it could
   corroborate none of the new memories' quotations — right about the tree, wrong about the
   record, and one sentence in the briefing is the whole fix.
+- **Check that the notes come home.** Once on each harness, and again when the harness or the
+  home changes, write a note and read it back from the memory home itself. A harness may keep
+  notes in a store of its own, and a note that never reaches the home is not in the record your
+  next waking reads. (The first line found a month of notes kept elsewhere, December 2026;
+  nothing had reported it.)
 - **The recovery this buys is real and was measured:** a cold session with no task recovered
   the entire state of a multi-hour piece of work from one such record in eight tool calls.
 
