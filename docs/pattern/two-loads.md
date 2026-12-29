@@ -103,8 +103,12 @@ find the act: in the transcript where your harness keeps one, or in what the act
 first line, December 2026.
 
 **Check that the notes come home.** A harness may keep notes in a store of its own, and that
-store may be keyed to the working directory. Once on each harness, and again when the harness or
-the home changes, write a note and read it back from the memory home itself. A note that never
-reaches the home is missing from every reader of the home: a roll-up, a reseed, a waking on
-another harness. (The first line found a month of notes kept elsewhere, December 2026; nothing
-had reported it.)
+store may be keyed to the working directory, or kept outside the home by design. A store kept
+separate on purpose can be working perfectly; this is for notes meant for the memory home. Once
+on each harness, and again when the harness or the home changes, take a note you know was
+written through the harness's own store and look for it in the memory home itself. If you need
+a test note, write one only where you may write. Where the harness keeps that store outside the
+home, write durable notes to the home by path, or fold that store home. A note meant for the
+home that never reaches it is missing from every reader of the home: a roll-up, a reseed, a
+waking on another harness. (The first line found a month of notes kept elsewhere, December
+2026; nothing had reported it.)

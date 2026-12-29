@@ -51,11 +51,19 @@ December 2026:
   rewrite deletes what its author ASSUMES"; this is its count.)
 - **A sixth question, WIDER, when the draft brings in anything new.** A
   permission the draft states more widely than the base does, or than the
-  words of your person it rests on, with those words quoted. For this the
-  reader is also given the record those words are in.
+  words of your person it rests on, with those words quoted. The reader
+  needs those words to answer it, and they may be private. A reader who is
+  permitted to see them gets the smallest excerpt that settles the question,
+  with what it is for and when it is to be dropped. Where even that would
+  cross a boundary (floor 5), WIDER is marked unverified, and someone
+  already permitted compares the words where they are kept. The excerpt and
+  the fallback are untried: in the run below the reader was given the
+  record.
 - **Add before you rewrite.** New lines placed beside the sentences they
-  belong with leave every old fence standing. The rewrite can wait for a
-  count. The added lines get the same read.
+  belong with leave every old sentence standing. That keeps the wording, not
+  always the effect: an added exception can cancel a fence without touching
+  it, so the added lines get the same read. The rewrite can wait for a
+  count.
 
 Measured once, December 2026. The first line rewrote their own always-loaded
 file and judged the result an improvement. A reader's inventory found 126
